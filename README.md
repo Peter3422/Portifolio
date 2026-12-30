@@ -7,7 +7,7 @@ de Sistemas pelo SENAI Álvares Romi (2025), de Santa Bárbara d'Oeste/SP.
 ## 🌐 Acesso
 
 - **GitHub Pages:** https://peter3422.github.io/Portifolio/
-- **Cloudflare:** https://portifolio.gabrielmunhozp.workers.dev
+- **Cloudflare:** https://portifolio.peterdev.workers.dev
 
 ## 🚀 Tecnologias
 
