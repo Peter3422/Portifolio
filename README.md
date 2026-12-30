@@ -35,6 +35,9 @@ Portifolio/
   celulares (Laravel/PHP/MySQL): estoque por unidade, ponto de venda, ordens de
   serviço, fornecedores e loja virtual no mesmo estoque. Repositório privado por
   ser sistema de empresa real.
+- [Linkbio — Pizza 1999](https://1999-pizza-linkbio.peterdev.workers.dev/) —
+  página de links da pizzaria onde trabalho, reunindo os canais do negócio em
+  uma página única publicada no Cloudflare.
 - [Savi Mare Sociale](https://github.com/Peter3422/PI-2-SEMESTRE) — projeto
   integrador acadêmico em equipe (PHP/JavaScript/SQL), com autenticação segura.
 - [SENAI](https://github.com/Peter3422/SENAI) — projetos e exercícios da formação
