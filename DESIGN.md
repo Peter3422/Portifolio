@@ -37,3 +37,22 @@ Pedido de Gabriel: layout mais inovador, como página de venda de produto, e tro
 - Stack em grade de especificações; trajetória como changelog com rótulo mono à esquerda; contato como CTA final em caixa alta gigante.
 - Copy nova: hero "Desenvolvo sistemas web completos, do banco de dados à tela que a equipe usa no balcão." Sobre: "Código direto. Sistema que aguenta o dia a dia." EN espelha o mesmo layout.
 - Motion: reveal suave + marquee + parallax leve do hero, tudo desligado em `prefers-reduced-motion`; alvos ≥44px, foco visível vermelho, sem scroll horizontal.
+
+## Revisão 30/12/2026 (19:39) — olhar de contratador, paleta nova
+
+Gabriel não gostou das cores obsidiana/gelo/vermelho e liberou trocar. Nova paleta, pensada para contratador: confiança e leitura rápida, sem perder identidade.
+
+| Token | Hex | Papel |
+|---|---|---|
+| `--bg` | `#0c1420` azul-tinta | Fundo principal |
+| `--surface` | `#121e2e` | Cartões |
+| `--surface-2` | `#18283c` | Superfície elevada |
+| `--border` | `#24344a` | Bordas |
+| `--text` | `#f4efe6` marfim quente | Texto principal |
+| `--muted` | `#aeb9c6` | Texto secundário |
+| `--accent` | `#ffb224` âmbar | Ação primária, foco, destaques |
+| `--accent-dark` | `#5a3d0a` | Borda de destaque |
+
+Justificativa: azul profundo lê como confiança/profissionalismo para recrutador; marfim quente evita o branco frio genérico; âmbar é o único acento e guia o olho para disponibilidade, prova e CTA. Verde só no WhatsApp (semântico). Contraste: marfim sobre azul-tinta >13:1; âmbar sobre azul-tinta ≈9:1; texto escuro sobre botão âmbar ≈9:1.
+
+Olhar de contratador aplicado: status "Disponível para estágio e vaga júnior" no topo, linha de prova rápida no hero (DWCELL, nota 10/10, AZ-900, inglês B2), seção de projetos renomeada "Prova de trabalho", CTA de contato direto com número visível. Rodadas de refinamento com screenshots: r1 paleta+prova, r2 hero mais curto para CTA caber na primeira tela (desktop e mobile).
