@@ -1,12 +1,19 @@
 # Portfólio — Gabriel Munhoz Peterlini
 
-Portfólio pessoal para apresentar projetos, conhecimentos e experiências na área de Desenvolvimento de Sistemas.
+Portfólio pessoal de **Gabriel Munhoz Peterlini**, estudante de Análise e
+Desenvolvimento de Sistemas na FATEC Ministro Ralph e técnico em Desenvolvimento
+de Sistemas pelo SENAI Álvares Romi (2025), de Santa Bárbara d'Oeste/SP.
+
+## 🌐 Acesso
+
+- **GitHub Pages:** https://peter3422.github.io/Portifolio/
+- **Cloudflare:** https://portifolio.gabrielmunhozp.workers.dev
 
 ## 🚀 Tecnologias
 
-- HTML5
-- CSS3
-- JavaScript
+- HTML5 semântico
+- CSS3 (responsivo, acessível, `prefers-reduced-motion`)
+- JavaScript enxuto, sem framework
 - Git e GitHub
 
 ## 📁 Estrutura
@@ -18,40 +25,37 @@ Portifolio/
 │   └── style.css
 ├── js/
 │   └── main.js
+├── .nojekyll
 └── README.md
 ```
 
-## 💻 Sobre o projeto
+## 📌 Projetos apresentados
 
-Portfólio pessoal desenvolvido para apresentar projetos de desenvolvimento e aplicar conceitos de desenvolvimento web, JavaScript, design responsivo, animações e versionamento com Git.
-
-## 🌐 Acesso
-
-[Ver o portfólio online](https://portifolio.peterdev.workers.dev)
-
-## 📌 Projetos e estudos
-
-O repositório [SENAI](https://github.com/Peter3422/SENAI) reúne projetos e exercícios organizados por área:
-
-- [Diário de sonhos](https://github.com/Peter3422/SENAI/tree/master/projetos/web/php/diario-de-sonhos) — projeto acadêmico em PHP e MySQL.
-- [Urna eletrônica](https://github.com/Peter3422/SENAI/tree/master/projetos/web/php/urna-eletronica) — aplicação de votação acadêmica.
-- [Todos os projetos e exercícios](https://github.com/Peter3422/SENAI) — coleção de estudos em PHP, front-end, Android e SQL.
+- **DWCELL** — sistema comercial de gestão para lojas de assistência e venda de
+  celulares (Laravel/PHP/MySQL): estoque por unidade, ponto de venda, ordens de
+  serviço, fornecedores e loja virtual no mesmo estoque. Repositório privado por
+  ser sistema de empresa real.
+- [Savi Mare Sociale](https://github.com/Peter3422/PI-2-SEMESTRE) — projeto
+  integrador acadêmico em equipe (PHP/JavaScript/SQL), com autenticação segura.
+- [SENAI](https://github.com/Peter3422/SENAI) — projetos e exercícios da formação
+  técnica, incluindo urna eletrônica em PHP/MySQL.
+- [Exercícios em C — FATEC](https://github.com/Peter3422/exercicios-c-fatec)
+- [Engenharia de software — FATEC](https://github.com/Peter3422/engenharia-software-fatec)
 
 ## 🛠️ Executar localmente
-
-Clone o repositório:
 
 ```bash
 git clone https://github.com/Peter3422/Portifolio.git
 cd Portifolio
 ```
 
-Abra `index.html` no navegador. Para desenvolvimento, use o Visual Studio Code com Live Server.
+Abra `index.html` no navegador ou use o Live Server do VS Code. Não há etapa de
+build.
 
 ## 📚 Formação
 
-- Análise e Desenvolvimento de Sistemas — FATEC
-- Técnico em Desenvolvimento de Sistemas — SENAI
+- Análise e Desenvolvimento de Sistemas — FATEC Ministro Ralph (em andamento)
+- Técnico em Desenvolvimento de Sistemas — SENAI Álvares Romi (2025)
 
 ## 📫 Contato
 

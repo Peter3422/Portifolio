@@ -3,290 +3,238 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfólio de Gabriel Munhoz Peterlini — Desenvolvedor, estudante de ADS, IA, Cloud e Automação." />
-  <meta name="theme-color" content="#07070b" />
-  <title>Gabriel Munhoz Peterlini | Developer Portfolio</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Portfólio de Gabriel Munhoz Peterlini — estudante de ADS na FATEC, técnico em Desenvolvimento de Sistemas pelo SENAI. Laravel, PHP, MySQL, JavaScript, C, Java e Python." />
+  <meta name="theme-color" content="#0b0d10" />
+  <meta property="og:title" content="Gabriel Munhoz Peterlini — Portfólio" />
+  <meta property="og:description" content="Desenvolvedor em formação: sistemas web, automação e infraestrutura. Projetos reais em Laravel/PHP, MySQL e JavaScript." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://peter3422.github.io/Portifolio/" />
+  <title>Gabriel Munhoz Peterlini — Portfólio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0d10'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%2332bcad' text-anchor='middle'%3EG.%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div id="loader">
-    <div class="loader-grid"></div>
-    <div class="loader-content">
-      <span class="loader-code">&lt;/&gt;</span>
-      <div class="loader-line"><span></span></div>
-      <p>INITIALIZING PORTFOLIO<span class="blink">_</span></p>
-    </div>
-  </div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <canvas id="particleCanvas"></canvas>
-  <div class="noise"></div>
-  <div class="cursor-glow"></div>
-  <div class="scroll-progress"></div>
-
-  <header id="navbar">
-    <a href="#home" class="logo magnetic" aria-label="Início">GMP<span>.</span></a>
-    <nav>
-      <a href="#about">Sobre</a>
-      <a href="#projects">Projetos</a>
+  <header class="topbar">
+    <a class="logo" href="#inicio" aria-label="Início">GMP<span>.</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#projetos">Projetos</a>
       <a href="#stack">Stack</a>
-      <a href="#journey">Jornada</a>
+      <a href="#formacao">Formação</a>
     </nav>
-    <a href="#contact" class="nav-cta magnetic">Vamos conversar <span>↗</span></a>
+    <a class="nav-cta" href="#contato">Contato</a>
   </header>
 
-  <main>
-    <section id="home" class="hero section">
-      <div class="hero-orbit orbit-a"></div>
-      <div class="hero-orbit orbit-b"></div>
-      <div class="hero-glow"></div>
-      <div class="hero-grid"></div>
-
-      <div class="hero-content">
-        <div class="status reveal-up">
-          <span class="status-dot"></span>
-          <span>DISPONÍVEL PARA NOVAS OPORTUNIDADES</span>
-        </div>
-
-        <p class="eyebrow reveal-up">PORTFOLIO / 2026</p>
-
-        <h1 class="hero-title">
-          <span class="line reveal-mask">Eu transformo</span>
-          <span class="line reveal-mask gradient-text">ideias em sistemas.</span>
-        </h1>
-
-        <div class="hero-bottom reveal-up">
-          <p class="hero-description">
-            Desenvolvedor e estudante de Análise e Desenvolvimento de Sistemas.
-            Explorando <strong>software, IA, automação e cloud</strong> para construir
-            produtos que realmente funcionam.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="button primary magnetic">Ver projetos <span>↓</span></a>
-            <a href="#about" class="button ghost magnetic">Conhecer meu perfil</a>
-          </div>
-        </div>
+  <main id="conteudo">
+    <section id="inicio" class="hero">
+      <p class="status"><span class="status-dot" aria-hidden="true"></span> Aberto a estágio e oportunidades júnior em tecnologia</p>
+      <h1>Gabriel Munhoz<br />Peterlini<span class="accent">.</span></h1>
+      <p class="hero-role">Estudante de ADS na FATEC · Técnico em Desenvolvimento de Sistemas (SENAI)</p>
+      <p class="hero-text">
+        Construo sistemas web que resolvem problema real — do banco de dados à tela que
+        a pessoa usa todo dia. Meu foco atual é <strong>Laravel/PHP, MySQL e JavaScript</strong>,
+        com interesse em automação, IA aplicada e infraestrutura.
+      </p>
+      <div class="hero-actions">
+        <a class="button primary" href="#projetos">Ver projetos</a>
+        <a class="button ghost" href="https://github.com/Peter3422" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="button ghost" href="https://www.linkedin.com/in/gabrielmunhozp/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
-
-      <div class="hero-meta">
-        <div><span>01</span><small>DEVELOPMENT</small></div>
-        <div><span>02</span><small>AI & AUTOMATION</small></div>
-        <div><span>03</span><small>CLOUD</small></div>
-      </div>
-
-      <div class="scroll-indicator"><span></span><small>SCROLL TO EXPLORE</small></div>
-      <div class="hero-code code-float-1">const future = build();</div>
-      <div class="hero-code code-float-2">deploy --production</div>
+      <ul class="hero-meta">
+        <li><strong>Santa Bárbara d'Oeste</strong><span>SP, Brasil</span></li>
+        <li><strong>ADS — FATEC</strong><span>em andamento</span></li>
+        <li><strong>SENAI</strong><span>técnico, 2025</span></li>
+      </ul>
     </section>
 
-    <section id="about" class="about section">
-      <div class="section-label"><span>01</span> SOBRE MIM</div>
-
-      <div class="about-layout">
-        <div class="about-sticky">
-          <p class="giant-text">BUILD.<br>LEARN.<br><span>EVOLVE.</span></p>
-          <div class="terminal-card">
-            <div class="terminal-bar"><i></i><i></i><i></i><span>gabriel@portfolio:~</span></div>
-            <div class="terminal-body">
-              <p><span class="prompt">➜</span> <span class="cmd">whoami</span></p>
-              <p class="terminal-output">Gabriel Munhoz Peterlini</p>
-              <p><span class="prompt">➜</span> <span class="cmd">cat profile.txt</span></p>
-              <p class="terminal-output">Developer / ADS Student / Builder</p>
-              <p><span class="prompt">➜</span> <span class="cmd">_</span></p>
-            </div>
-          </div>
-        </div>
-
+    <section id="sobre" class="section">
+      <p class="section-label"><span>01</span> Sobre</p>
+      <div class="about-grid">
+        <h2>Problema real,<br />solução simples<br />que funciona.</h2>
         <div class="about-copy">
-          <p class="large-paragraph reveal-text">
-            Sou um desenvolvedor em formação com foco em transformar problemas em soluções
-            técnicas. Minha abordagem combina <em>curiosidade técnica, experimentação prática
-            e construção contínua</em>.
+          <p>
+            Sou desenvolvedor em formação, com base técnica do SENAI e graduação em
+            Análise e Desenvolvimento de Sistemas na FATEC Ministro Ralph. Aprendo
+            construindo: cada projeto aqui nasceu de uma necessidade concreta ou de
+            um desafio acadêmico levado a sério.
           </p>
-
-          <div class="about-columns">
-            <div class="about-card tilt-card">
-              <span class="card-number">01</span>
-              <h3>Desenvolvimento</h3>
-              <p>Construção de aplicações web, lógica de sistemas e experiências digitais.</p>
-            </div>
-            <div class="about-card tilt-card">
-              <span class="card-number">02</span>
-              <h3>IA & Automação</h3>
-              <p>Exploração de ferramentas inteligentes para ampliar produtividade e capacidade técnica.</p>
-            </div>
-            <div class="about-card tilt-card">
-              <span class="card-number">03</span>
-              <h3>Cloud & Infra</h3>
-              <p>Servidores, deploy, ambientes remotos e infraestrutura aplicada a projetos reais.</p>
-            </div>
-            <div class="about-card tilt-card">
-              <span class="card-number">04</span>
-              <h3>Aprendizado</h3>
-              <p>Estudo constante de novas tecnologias e aprofundamento através da prática.</p>
-            </div>
-          </div>
+          <p>
+            Minha abordagem é pragmática — entender o problema, comparar caminhos pelo
+            custo-benefício, entregar algo funcional e testar de verdade. Segurança
+            (autenticação, consultas parametrizadas, validação) faz parte da
+            implementação, não é etapa opcional.
+          </p>
+          <ul class="about-points">
+            <li><strong>Desenvolvimento web</strong> — aplicações completas, do CRUD ao sistema comercial</li>
+            <li><strong>Automação e IA</strong> — ferramentas inteligentes para ganhar produtividade</li>
+            <li><strong>Infraestrutura</strong> — Linux, servidores, deploy e ambientes de desenvolvimento</li>
+          </ul>
         </div>
       </div>
     </section>
 
-    <section class="marquee-section">
-      <div class="marquee">
-        <div class="marquee-track">
-          <span>CODE</span><b>✦</b><span>CREATE</span><b>✦</b><span>DEPLOY</span><b>✦</b>
-          <span>LEARN</span><b>✦</b><span>ITERATE</span><b>✦</b>
-          <span>CODE</span><b>✦</b><span>CREATE</span><b>✦</b><span>DEPLOY</span><b>✦</b>
-          <span>LEARN</span><b>✦</b><span>ITERATE</span><b>✦</b>
+    <section id="projetos" class="section">
+      <p class="section-label"><span>02</span> Projetos</p>
+      <h2 class="section-title">O que eu já construí</h2>
+
+      <div class="project-grid">
+        <article class="project featured">
+          <div class="project-head">
+            <span class="tag">Laravel</span><span class="tag">PHP</span><span class="tag">MySQL</span>
+            <span class="project-badge">Sistema real</span>
+          </div>
+          <h3>DWCELL — sistema de gestão para lojas</h3>
+          <p>
+            Sistema comercial completo para uma rede de assistência e venda de celulares
+            com duas lojas: estoque por unidade, ponto de venda/caixa, ordens de serviço,
+            fornecedores, transferências entre lojas e loja virtual compartilhando o mesmo
+            estoque. Feito para substituir planilhas, com interface pensada para quem usa
+            no balcão, sem conhecimento técnico.
+          </p>
+          <p class="project-note">Repositório privado — é o sistema de uma empresa real. Posso apresentar a arquitetura e as telas em conversa.</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <span class="tag">PHP</span><span class="tag">JavaScript</span><span class="tag">SQL</span>
+            <span class="project-badge">Em equipe</span>
+          </div>
+          <h3>Savi Mare Sociale</h3>
+          <p>
+            Projeto integrador acadêmico desenvolvido em equipe: aplicação web com
+            cadastro, login e autenticação segura — senhas com hash, consultas
+            parametrizadas e proteção contra SQL Injection, XSS e CSRF.
+          </p>
+          <a class="project-link" href="https://github.com/Peter3422/PI-2-SEMESTRE" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <span class="tag">PHP</span><span class="tag">MySQL</span><span class="tag">Web</span>
+          </div>
+          <h3>Urna eletrônica e projetos do SENAI</h3>
+          <p>
+            Coleção de projetos e exercícios da formação técnica, incluindo simulação de
+            urna eletrônica com frontend, backend e persistência, além de estudos em
+            PHP, front-end, Android e SQL organizados por área.
+          </p>
+          <a class="project-link" href="https://github.com/Peter3422/SENAI" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <span class="tag">C</span><span class="tag">Lógica</span>
+          </div>
+          <h3>Exercícios em C — FATEC</h3>
+          <p>
+            Programas em C da graduação: cadastro, arrays, consultas e controle de
+            estoque, com soluções didáticas e código legível.
+          </p>
+          <a class="project-link" href="https://github.com/Peter3422/exercicios-c-fatec" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <span class="tag">Python</span><span class="tag">Notebooks</span>
+          </div>
+          <h3>Engenharia de software — FATEC</h3>
+          <p>
+            Notebooks e estudos da disciplina de engenharia de software: análise,
+            modelagem e prática de desenvolvimento orientado a processo.
+          </p>
+          <a class="project-link" href="https://github.com/Peter3422/engenharia-software-fatec" target="_blank" rel="noopener">Ver no GitHub ↗</a>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+          </div>
+          <h3>Este portfólio</h3>
+          <p>
+            Site estático, responsivo e acessível, sem framework: HTML semântico, CSS
+            moderno e JavaScript enxuto. Publicado no GitHub Pages e no Cloudflare.
+          </p>
+          <a class="project-link" href="https://github.com/Peter3422/Portifolio" target="_blank" rel="noopener">Ver código ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <p class="section-label"><span>03</span> Stack</p>
+      <h2 class="section-title">Ferramentas que eu uso</h2>
+      <div class="stack-grid">
+        <div class="stack-card">
+          <h3>Backend</h3>
+          <ul><li>Laravel</li><li>PHP</li><li>Java</li><li>Python</li><li>C</li><li>Node.js</li></ul>
+        </div>
+        <div class="stack-card">
+          <h3>Frontend</h3>
+          <ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Bootstrap</li></ul>
+        </div>
+        <div class="stack-card">
+          <h3>Dados</h3>
+          <ul><li>MySQL</li><li>SQL</li><li>Modelagem relacional</li></ul>
+        </div>
+        <div class="stack-card">
+          <h3>Infra &amp; fluxo</h3>
+          <ul><li>Git e GitHub</li><li>Linux</li><li>Cloudflare</li><li>VS Code</li><li>Windows + WSL</li></ul>
         </div>
       </div>
     </section>
 
-    <section id="projects" class="projects section">
-      <div class="section-label"><span>02</span> PROJETOS SELECIONADOS</div>
-      <div class="projects-header">
-        <h2 class="split-title">Coisas que eu<br><span>construí.</span></h2>
-        <p>Projetos acadêmicos, experimentais e práticos que representam diferentes áreas da minha evolução técnica.</p>
-      </div>
-
-      <div class="project-list">
-        <article class="project project-featured reveal-project">
-          <div class="project-visual project-kartero">
-            <div class="visual-grid"></div>
-            <div class="delivery-ui">
-              <div class="delivery-top"><span>KARTERO</span><i></i></div>
-              <div class="delivery-map"><div class="route r1"></div><div class="route r2"></div><div class="pin p1"></div><div class="pin p2"></div></div>
-              <div class="delivery-card"><small>ENTREGA EM ANDAMENTO</small><strong>Seu pedido está a caminho</strong><div class="progress-mini"><span></span></div></div>
-            </div>
-            <span class="project-index">01</span>
+    <section id="formacao" class="section">
+      <p class="section-label"><span>04</span> Formação</p>
+      <h2 class="section-title">Trajetória</h2>
+      <ol class="timeline">
+        <li>
+          <span class="time">2025</span>
+          <div>
+            <h3>Técnico em Desenvolvimento de Sistemas — SENAI Álvares Romi</h3>
+            <p>Formação técnica concluída, com projetos em PHP, web, Android e banco de dados.</p>
           </div>
-          <div class="project-info">
-            <div><span class="tag">INTEGRADOR</span><span class="tag">DELIVERY</span></div>
-            <h3>Kartero Delivery</h3>
-            <p>Sistema voltado ao ecossistema de entregas, desenvolvido como projeto integrador, explorando produto, lógica e experiência do usuário.</p>
-            <a href="#" class="project-link disabled-link">Projeto em desenvolvimento <span>↗</span></a>
+        </li>
+        <li>
+          <span class="time">Atual</span>
+          <div>
+            <h3>Análise e Desenvolvimento de Sistemas — FATEC Ministro Ralph</h3>
+            <p>Graduação em andamento, aprofundando software, arquitetura e projetos em equipe.</p>
           </div>
-        </article>
-
-        <article class="project reveal-project">
-          <div class="project-visual project-urna">
-            <div class="visual-scan"></div>
-            <div class="urna-machine">
-              <div class="screen"><div class="screen-lines"></div><span>URNA</span><strong>CONFIRME SEU VOTO</strong></div>
-              <div class="keys"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><b></b><b></b></div>
-            </div>
-            <span class="project-index">02</span>
+        </li>
+        <li>
+          <span class="time">Contínuo</span>
+          <div>
+            <h3>Projetos reais e estudo aplicado</h3>
+            <p>Sistema comercial em uso, automação com IA, Linux e infraestrutura — aprender construindo e testando.</p>
           </div>
-          <div class="project-info">
-            <div><span class="tag">PHP</span><span class="tag">JAVASCRIPT</span><span class="tag">MYSQL</span></div>
-            <h3>Urna Eletrônica</h3>
-            <p>Aplicação desenvolvida para simular um sistema de votação, trabalhando frontend, backend e persistência de dados.</p>
-            <a href="https://github.com/Peter3422/SENAI/tree/master/projetos/web/php/urna-eletronica" target="_blank" rel="noopener" class="project-link">Ver código no GitHub <span>↗</span></a>
-          </div>
-        </article>
-
-        <article class="project reveal-project">
-          <div class="project-visual project-cloud">
-            <div class="cloud-node n1"></div><div class="cloud-node n2"></div><div class="cloud-node n3"></div><div class="cloud-node n4"></div>
-            <svg viewBox="0 0 600 350" preserveAspectRatio="none">
-              <line x1="120" y1="90" x2="330" y2="170"/><line x1="330" y1="170" x2="480" y2="80"/>
-              <line x1="330" y1="170" x2="430" y2="280"/><line x1="120" y1="90" x2="430" y2="280"/>
-            </svg>
-            <div class="cloud-console">STATUS: <span>ONLINE</span><br>UPTIME: 99.9%<br><b>● SERVER RUNNING</b></div>
-            <span class="project-index">03</span>
-          </div>
-          <div class="project-info">
-            <div><span class="tag">CLOUD</span><span class="tag">JAVA</span><span class="tag">LINUX</span></div>
-            <h3>Infraestrutura & Servidores</h3>
-            <p>Experimentação prática com servidores, ambientes em cloud, hospedagem e configuração de serviços.</p>
-            <a href="#" class="project-link disabled-link">Em expansão <span>↗</span></a>
-          </div>
-        </article>
-      </div>
+        </li>
+      </ol>
     </section>
 
-    <section id="stack" class="stack section">
-      <div class="section-label"><span>03</span> ARSENAL TÉCNICO</div>
-      <div class="stack-layout">
-        <h2 class="stack-title">Ferramentas são<br>meio.<br><span>Construir é o fim.</span></h2>
-
-        <div class="stack-orbit">
-          <div class="core">GMP</div>
-          <div class="orbit orbit-1"><span>HTML</span><span>CSS</span><span>JS</span></div>
-          <div class="orbit orbit-2"><span>PHP</span><span>C</span><span>JAVA</span><span>PYTHON</span></div>
-          <div class="orbit orbit-3"><span>MYSQL</span><span>GIT</span><span>LINUX</span><span>CLOUD</span></div>
-        </div>
-      </div>
-
-      <div class="skills-grid">
-        <div class="skill-row"><span>01</span><strong>FRONTEND</strong><div class="skill-line"><i style="--w:82%"></i></div><small>HTML / CSS / JavaScript</small></div>
-        <div class="skill-row"><span>02</span><strong>BACKEND</strong><div class="skill-line"><i style="--w:68%"></i></div><small>PHP / Java / C</small></div>
-        <div class="skill-row"><span>03</span><strong>DATA</strong><div class="skill-line"><i style="--w:58%"></i></div><small>MySQL</small></div>
-        <div class="skill-row"><span>04</span><strong>INFRA</strong><div class="skill-line"><i style="--w:64%"></i></div><small>Cloud / Linux / Servers</small></div>
-      </div>
-    </section>
-
-    <section id="journey" class="journey section">
-      <div class="section-label"><span>04</span> JORNADA</div>
-      <div class="journey-intro">
-        <p class="eyebrow">CONTINUOUS PROGRESSION</p>
-        <h2>Uma linha do tempo<br>que ainda está sendo <span>escrita.</span></h2>
-      </div>
-
-      <div class="timeline">
-        <div class="timeline-line"></div>
-        <article class="timeline-item left">
-          <div class="time">2025</div>
-          <div class="timeline-content">
-            <span>FORMAÇÃO TÉCNICA</span>
-            <h3>Desenvolvimento de Sistemas</h3>
-            <p>Conclusão da formação técnica e consolidação da base em desenvolvimento.</p>
-          </div>
-        </article>
-        <article class="timeline-item right">
-          <div class="time">2026</div>
-          <div class="timeline-content">
-            <span>ENSINO SUPERIOR</span>
-            <h3>Análise e Desenvolvimento de Sistemas</h3>
-            <p>Aprofundamento em software, arquitetura, projetos e desenvolvimento profissional.</p>
-          </div>
-        </article>
-        <article class="timeline-item left">
-          <div class="time">NOW</div>
-          <div class="timeline-content active">
-            <span>BUILDING</span>
-            <h3>Projetos, IA e Infraestrutura</h3>
-            <p>Expandindo o repertório técnico através de projetos reais e experimentação constante.</p>
-          </div>
-        </article>
-        <article class="timeline-item right future">
-          <div class="time">NEXT</div>
-          <div class="timeline-content">
-            <span>UNKNOWN TERRITORY</span>
-            <h3>Próximo nível</h3>
-            <p>O próximo projeto ainda não existe. Isso é justamente o mais interessante.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="contact" class="contact section">
-      <div class="contact-grid"></div>
-      <p class="eyebrow">05 / CONNECTION</p>
-      <h2 class="contact-title">Vamos construir<br>algo <span class="contact-word">grande.</span></h2>
+    <section id="contato" class="section contact">
+      <p class="section-label"><span>05</span> Contato</p>
+      <h2 class="contact-title">Vamos conversar?</h2>
+      <p class="contact-text">
+        Busco estágio ou oportunidade júnior em desenvolvimento, suporte técnico,
+        banco de dados, automação ou infraestrutura. O caminho mais rápido é o e-mail
+        ou o LinkedIn.
+      </p>
       <div class="contact-actions">
-        <a href="mailto:gabrielmunhozp@gmail.com" class="big-link magnetic">Enviar mensagem <span>↗</span></a>
-        <a href="https://github.com/Peter3422" target="_blank" rel="noopener" class="social-link magnetic">GitHub <span>↗</span></a>
-        <a href="https://www.linkedin.com/in/gabrielmunhozp/" target="_blank" rel="noopener" class="social-link magnetic">LinkedIn <span>↗</span></a>
-      </div>
-      <div class="contact-footer">
-        <span>© 2026 GABRIEL MUNHOZ PETERLINI</span>
-        <span>DESIGNED & BUILT WITH CODE</span>
+        <a class="button primary" href="mailto:gabrielmunhozp@gmail.com">gabrielmunhozp@gmail.com</a>
+        <a class="button ghost" href="https://www.linkedin.com/in/gabrielmunhozp/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="button ghost" href="https://github.com/Peter3422" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </section>
   </main>
+
+  <footer>
+    <span>© <span id="ano">2026</span> Gabriel Munhoz Peterlini</span>
+    <span>Santa Bárbara d'Oeste · SP</span>
+  </footer>
 
   <script src="js/main.js"></script>
 </body>
