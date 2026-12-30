@@ -26,3 +26,14 @@ Contraste verificado: gelo sobre obsidiana ≈ 16:1; vermelho racing sobre obsid
 - Tokens em `css/style.css`; nada de hex solto em componente novo.
 - Imagem do hero dessaturada para não brigar com a paleta.
 - Tipografia, layout e motion inalterados nesta troca — só cor.
+
+## Redesign 30/12/2026 — página de lançamento de produto
+
+Pedido de Gabriel: layout mais inovador, como página de venda de produto, e troca da frase com "problemas reais". Direção: ele é o produto em lançamento, sem prova falsa.
+
+- Hero de lançamento: nome gigante em caixa alta, faixa vermelha de listras, foto dessaturada ao fundo, status de disponibilidade, CTA primário único (WhatsApp) e grade de especificações (cidade/formação).
+- Faixa de especificações (marquee de stack) e números reais em grade com divisórias de 1px: 16 projetos, 8 certificações/cursos, 2 lojas no DWCELL, 3 nuvens.
+- DWCELL como flagship em largura total; demais projetos em catálogo de 2 colunas (1 no mobile).
+- Stack em grade de especificações; trajetória como changelog com rótulo mono à esquerda; contato como CTA final em caixa alta gigante.
+- Copy nova: hero "Desenvolvo sistemas web completos, do banco de dados à tela que a equipe usa no balcão." Sobre: "Código direto. Sistema que aguenta o dia a dia." EN espelha o mesmo layout.
+- Motion: reveal suave + marquee + parallax leve do hero, tudo desligado em `prefers-reduced-motion`; alvos ≥44px, foco visível vermelho, sem scroll horizontal.
