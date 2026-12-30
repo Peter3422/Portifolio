@@ -64,7 +64,7 @@ build.
 
 - GitHub: https://github.com/Peter3422
 - LinkedIn: https://www.linkedin.com/in/gabrielmunhozp/
-- E-mail: gabrielmunhozp@gmail.com
+- E-mail: [gabrielmunhozp@gmail.com](mailto:gabrielmunhozp@gmail.com)
 
 ---
 
