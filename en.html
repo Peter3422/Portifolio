@@ -13,10 +13,11 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1420'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%23ffb224' text-anchor='middle'%3EG.%3C/text%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&family=Sora:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+<div class="scroll-progress" aria-hidden="true"></div>
 <a class="skip-link" href="#content">Skip to content</a>
 <header class="topbar">
   <a class="logo" href="en.html" aria-label="Home">GMP<span>.</span></a>
@@ -27,9 +28,9 @@
   <a class="nav-cta" href="#contact">Contact</a>
 </header>
 <main id="content">
-<section class="hero"><div class="hero-bg" aria-hidden="true"><img src="img/hero-car.webp" alt="" width="1600" height="900" fetchpriority="high"></div><div class="hero-stripes" aria-hidden="true"></div>
+<section class="hero"><div class="hero-bg" aria-hidden="true"><img src="img/hero-car.webp" alt="" width="1600" height="900" fetchpriority="high"></div><div class="hero-stripes" aria-hidden="true"></div><div class="hero-grid"><div class="hero-copy">
   <p class="status"><span class="status-dot" aria-hidden="true"></span> Available for remote internships and junior roles in technology</p>
-  <h1>Gabriel Munhoz<br />Peterlini<span class="accent">.</span></h1>
+  <h1>Gabriel Munhoz<br /><span class="outline">Peterlini</span><span class="accent">.</span></h1>
   <p class="hero-role">Systems Analysis and Development student at FATEC (afternoon shift) · Systems Development Technician (SENAI)</p>
   <p class="hero-text">I build complete web systems, from the database to the screen a team uses at the counter every day. Current focus: <strong>Laravel/PHP, MySQL and JavaScript</strong>, with interest in automation, applied AI and infrastructure. English B2 · Microsoft Azure Fundamentals (AZ-900).</p>
   <p class="hero-proof">Quick proof: commercial system for two stores (DWCELL) · 10/10 on the Algorithms final project · Azure AZ-900 certified · English B2.</p>
@@ -45,7 +46,14 @@
     <li><strong>ADS — FATEC</strong><span>in progress, expected 2028</span></li>
     <li><strong>SENAI</strong><span>technical degree, 2025</span></li>
   </ul>
-</section>
+</div><aside class="hero-panel" aria-label="Proof panel: DWCELL system in use">
+        <div class="panel-head"><span class="panel-dot" aria-hidden="true"></span> DWCELL · system in use <span class="panel-live">2 stores</span></div>
+        <div class="panel-row"><span>POS / cash register</span><i style="--w:92%"></i></div>
+        <div class="panel-row"><span>Shared inventory</span><i style="--w:84%"></i></div>
+        <div class="panel-row"><span>Online store</span><i style="--w:76%"></i></div>
+        <div class="panel-row"><span>Service orders</span><i style="--w:68%"></i></div>
+        <ul class="panel-chips"><li>10/10 · Algorithms</li><li>Azure AZ-900</li><li>English B2</li><li>Laravel + MySQL</li></ul>
+      </aside></div></section>
 <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Laravel</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Java</span><span>Python</span><span>C</span><span>Azure AZ-900</span><span>Google Cloud</span><span>OCI</span><span>Linux</span><span>Cloudflare</span><span>Laravel</span><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>Java</span><span>Python</span><span>C</span><span>Azure AZ-900</span><span>Google Cloud</span><span>OCI</span><span>Linux</span><span>Cloudflare</span></div></div>
 <section class="stats" aria-label="Numbers so far">
 <div class="stat"><strong data-count="16">0</strong><span>projects built</span></div>

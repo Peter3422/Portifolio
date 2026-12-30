@@ -56,3 +56,12 @@ Gabriel não gostou das cores obsidiana/gelo/vermelho e liberou trocar. Nova pal
 Justificativa: azul profundo lê como confiança/profissionalismo para recrutador; marfim quente evita o branco frio genérico; âmbar é o único acento e guia o olho para disponibilidade, prova e CTA. Verde só no WhatsApp (semântico). Contraste: marfim sobre azul-tinta >13:1; âmbar sobre azul-tinta ≈9:1; texto escuro sobre botão âmbar ≈9:1.
 
 Olhar de contratador aplicado: status "Disponível para estágio e vaga júnior" no topo, linha de prova rápida no hero (DWCELL, nota 10/10, AZ-900, inglês B2), seção de projetos renomeada "Prova de trabalho", CTA de contato direto com número visível. Rodadas de refinamento com screenshots: r1 paleta+prova, r2 hero mais curto para CTA caber na primeira tela (desktop e mobile).
+
+## Revisão noite 30/12/2026 (19:49) — força visual e motion
+
+Gabriel achou o layout simples, sem força, e pediu muito mais animação sem bagunça. Auditoria: hero genérico (carro sem relação, prova em parágrafo, 4 CTAs iguais), cartões uniformes, DWCELL flagship sem presença, ritmo monocromático, float cobrindo o CTA no mobile.
+
+- Ousadia única: hero-painel vivo — nome display Sora 800 em 3 linhas com sobrenome vazado (outline), painel de prova DWCELL à direita com barras animadas e chips (10/10, AZ-900, B2), brilho âmbar à deriva, grade de fundo.
+- Ritmo: faixa de números âmbar sólida; seção de projetos clara (marfim) com flagship escuro em contraste; contato gigante com marca d'água GMP vazada.
+- Motion (vanilla, transform/opacity): entrada em cascata do hero, painel sobe com leve rotação, barras crescem, ponto de status pulsa, marquee, contadores, reveals em cascata por grade, tilt 3D leve nos cartões/painel (ponteiro fino), brilho varrendo o CTA primário, hover com elevação e escala do visual, stack/timeline com microdeslocamento, parallax do fundo, barra de progresso de leitura, float do WhatsApp só após rolar 650px. `prefers-reduced-motion` desliga tudo e mostra conteúdo/float de imediato.
+- Rodadas: r1 painel+seção clara (CTA fora da tela, overflow 49px); r2 CTA na primeira tela desktop/mobile PT/EN, overflow 0, telas DWCELL com rótulos PDV/2 LOJAS/E-COMMERCE; r3 alinhamento do painel e respiro do contato. Verificação em `verificacao-2026-12-30-noite/`.

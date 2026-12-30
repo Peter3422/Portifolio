@@ -56,3 +56,34 @@
     addEventListener('scroll',function(){var y=scrollY;if(y<900)bg.style.transform='translateY('+(y*.18)+'px) scale(1.06)';},{passive:true});
   }
 })();
+
+// Revisão noite: progresso, float tardio, cascata e tilt (vanilla)
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var bar = document.querySelector('.scroll-progress');
+  var floatBtn = document.querySelector('.whatsapp-float');
+  function onScroll(){
+    var max = document.documentElement.scrollHeight - innerHeight;
+    if(bar) bar.style.transform = 'scaleX(' + (max>0 ? Math.min(scrollY/max,1) : 0) + ')';
+    if(floatBtn) floatBtn.classList.toggle('show', scrollY > 650);
+  }
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  if(reduce) return;
+  // cascata: atraso por posição entre irmãos
+  document.querySelectorAll('.project-grid,.stack-grid,.stats').forEach(function(grid){
+    Array.prototype.forEach.call(grid.children, function(el,i){
+      el.style.transitionDelay = Math.min(i*55, 330) + 'ms';
+    });
+  });
+  // tilt leve com profundidade (só ponteiro fino)
+  if(matchMedia('(pointer:fine)').matches){
+    document.querySelectorAll('.project,.hero-panel').forEach(function(el){
+      el.addEventListener('pointermove', function(e){
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX-r.left)/r.width - .5, y = (e.clientY-r.top)/r.height - .5;
+        el.style.transform = 'perspective(900px) rotateX(' + (-y*3.2) + 'deg) rotateY(' + (x*3.2) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('pointerleave', function(){ el.style.transform=''; });
+    });
+  }
+})();
